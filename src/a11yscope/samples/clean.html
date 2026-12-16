@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maple Street Garden Club</title>
+<style>
+  body { color: #222222; background-color: #ffffff; }
+  .note { color: #595959; }
+  .banner { background: #1f3b57; }
+  .banner p { color: #ffffff; }
+  a { color: #0b5394; }
+</style>
+</head>
+<body>
+<a href="#main">Skip to main content</a>
+<header>
+  <h1>Maple Street Garden Club</h1>
+  <nav aria-label="Main">
+    <a href="/events">Events</a> | <a href="/plants">Plant library</a> | <a href="/join">Join</a>
+  </nav>
+</header>
+<main id="main">
+  <img src="garden-hero.jpg" alt="Volunteers planting bulbs along Maple Street">
+  <img src="divider.png" alt="">
+  <img src="logo.svg" alt="" role="presentation">
+  <div role="img" aria-label="Map of the community garden plots"></div>
+
+  <h2>Spring plant swap</h2>
+  <p class="note">Bring spare seedlings to the swap on Saturday morning.</p>
+  <div class="banner"><p>Members get early access to the seed exchange.</p></div>
+
+  <form action="/search">
+    <label for="q">Search plants</label>
+    <input type="text" id="q" name="q">
+    <label>Email <input type="email" name="email"></label>
+    <input type="text" aria-label="Postcode" name="postcode">
+    <button type="submit">Search</button>
+  </form>
+
+  <p>The swap takes place in the greenhouse. <a href="/swap">Read about the plant swap</a></p>
+  <p><a href="/photos"><img src="photos.png" alt="Photo gallery"></a>
+     <a href="https://example.com/newsletter" target="_blank">Newsletter archive (opens in a new tab)</a></p>
+
+  <h3>Volunteer rota</h3>
+  <table>
+    <tr><th scope="col">Day</th><th scope="col">Task</th></tr>
+    <tr><td>Saturday</td><td>Watering</td></tr>
+  </table>
+
+  <iframe src="map.html" title="Map of the community garden"></iframe>
+  <div id="notice">The greenhouse is closed for repairs.</div>
+  <div tabindex="0" role="region" aria-label="Sign-up sheet">Sign-up sheet</div>
+  <video src="tour.mp4" controls></video>
+</main>
+</body>
+</html>

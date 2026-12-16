@@ -1,0 +1,164 @@
+[
+ {
+  "rule": "html-lang-missing",
+  "line": 2,
+  "column": 1,
+  "severity": "error"
+ },
+ {
+  "rule": "viewport-zoom-disabled",
+  "line": 5,
+  "column": 1,
+  "severity": "error"
+ },
+ {
+  "rule": "title-empty",
+  "line": 6,
+  "column": 1,
+  "severity": "error"
+ },
+ {
+  "rule": "skip-link-missing",
+  "line": 15,
+  "column": 1,
+  "severity": "info"
+ },
+ {
+  "rule": "img-alt-missing",
+  "line": 19,
+  "column": 3,
+  "severity": "error"
+ },
+ {
+  "rule": "img-alt-filename",
+  "line": 20,
+  "column": 3,
+  "severity": "warning"
+ },
+ {
+  "rule": "heading-skipped",
+  "line": 23,
+  "column": 3,
+  "severity": "warning"
+ },
+ {
+  "rule": "contrast-low",
+  "line": 24,
+  "column": 3,
+  "severity": "error"
+ },
+ {
+  "rule": "contrast-low",
+  "line": 25,
+  "column": 23,
+  "severity": "error"
+ },
+ {
+  "rule": "form-label-missing",
+  "line": 28,
+  "column": 5,
+  "severity": "error"
+ },
+ {
+  "rule": "label-for-missing-id",
+  "line": 29,
+  "column": 5,
+  "severity": "warning"
+ },
+ {
+  "rule": "form-label-missing",
+  "line": 30,
+  "column": 5,
+  "severity": "error"
+ },
+ {
+  "rule": "button-name-missing",
+  "line": 31,
+  "column": 5,
+  "severity": "error"
+ },
+ {
+  "rule": "link-text-vague",
+  "line": 34,
+  "column": 46,
+  "severity": "warning"
+ },
+ {
+  "rule": "link-name-missing",
+  "line": 35,
+  "column": 6,
+  "severity": "error"
+ },
+ {
+  "rule": "link-new-window",
+  "line": 35,
+  "column": 29,
+  "severity": "info"
+ },
+ {
+  "rule": "heading-empty",
+  "line": 37,
+  "column": 3,
+  "severity": "error"
+ },
+ {
+  "rule": "heading-multiple-h1",
+  "line": 38,
+  "column": 3,
+  "severity": "warning"
+ },
+ {
+  "rule": "table-header-missing",
+  "line": 39,
+  "column": 3,
+  "severity": "warning"
+ },
+ {
+  "rule": "th-scope-missing",
+  "line": 44,
+  "column": 9,
+  "severity": "warning"
+ },
+ {
+  "rule": "iframe-title-missing",
+  "line": 48,
+  "column": 3,
+  "severity": "error"
+ },
+ {
+  "rule": "id-duplicate",
+  "line": 50,
+  "column": 3,
+  "severity": "error"
+ },
+ {
+  "rule": "tabindex-positive",
+  "line": 51,
+  "column": 3,
+  "severity": "warning"
+ },
+ {
+  "rule": "aria-attr-invalid",
+  "line": 52,
+  "column": 3,
+  "severity": "error"
+ },
+ {
+  "rule": "aria-role-invalid",
+  "line": 52,
+  "column": 3,
+  "severity": "error"
+ },
+ {
+  "rule": "aria-hidden-focusable",
+  "line": 53,
+  "column": 3,
+  "severity": "error"
+ },
+ {
+  "rule": "media-autoplay",
+  "line": 54,
+  "column": 3,
+  "severity": "warning"
+ }
+]

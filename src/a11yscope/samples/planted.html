@@ -1,0 +1,57 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>  </title>
+<style>
+  .note { color: #999999; background-color: #ffffff; }
+  .banner { background: #1f3b57; }
+  .banner p { color: #7f9bb8; }
+</style>
+</head>
+<body>
+<h1>Maple Street Garden Club</h1>
+<nav>
+  <a href="/events">Events</a> | <a href="/plants">Plant library</a> | <a href="/join">Join</a>
+</nav>
+<main>
+  <img src="garden-hero.jpg">
+  <img src="images/tulips.png" alt="tulips.png">
+  <img src="divider.png" alt="">
+
+  <h3>Spring plant swap</h3>
+  <p class="note">Bring spare seedlings to the swap on Saturday morning.</p>
+  <div class="banner"><p>Members get early access to the seed exchange.</p></div>
+
+  <form action="/search">
+    <input type="text" name="q" placeholder="Search plants">
+    <label for="email">Email</label>
+    <input type="email" id="email-address">
+    <button type="submit"><svg viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="4"/></svg></button>
+  </form>
+
+  <p>The swap takes place in the greenhouse. <a href="/swap">Click here</a></p>
+  <p><a href="/photos"></a> <a href="https://example.com/newsletter" target="_blank">Newsletter archive</a></p>
+
+  <h2></h2>
+  <h1>Volunteer rota</h1>
+  <table>
+    <tr><td>Saturday</td><td>Watering</td></tr>
+    <tr><td>Sunday</td><td>Weeding</td></tr>
+  </table>
+  <table>
+    <tr><th>Day</th><th scope="col">Task</th></tr>
+    <tr><td>Saturday</td><td>Watering</td></tr>
+  </table>
+
+  <iframe src="map.html"></iframe>
+  <div id="notice">The greenhouse is closed for repairs.</div>
+  <p id="notice">Check back next month.</p>
+  <div tabindex="2">Sign-up sheet</div>
+  <div aria-labeledby="notice" role="bannerish">Club news</div>
+  <div aria-hidden="true"><a href="/hidden-offer">Member offer</a></div>
+  <video src="tour.mp4" autoplay controls></video>
+</main>
+</body>
+</html>
