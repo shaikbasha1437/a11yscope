@@ -10,7 +10,7 @@ pip install "a11yscope @ git+https://github.com/shaikbasha1437/a11yscope.git"
 
 **Live demo:** <https://shaikbasha1437.github.io/a11yscope/> (runs entirely in your browser).
 
-- No dependencies: the parser is the Python standard library's `html.parser`.
+- No dependencies: the parser is a vendored copy of Python 3.13's `html.parser`, so results are the same on Python 3.11, 3.12 and 3.13.
 - Input: one or more HTML files, directories (every `.html`, `.htm` and `.xhtml` file inside, recursively), or stdin.
 - Output: text, JSON (`--json`), Markdown (`--markdown`), SARIF 2.1.0 (`--sarif`, for GitHub code scanning) and a standalone HTML report (`--html`).
 - CI gate: `--fail-on error|warning|none`.

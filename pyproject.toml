@@ -63,6 +63,7 @@ addopts = "-q"
 line-length = 100
 target-version = "py311"
 src = ["src", "tests"]
+extend-exclude = ["src/a11yscope/_htmlparser.py"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "W"]
@@ -71,7 +72,7 @@ ignore = ["E501"]
 [tool.coverage.run]
 source = ["a11yscope"]
 branch = true
-omit = ["*/__main__.py"]
+omit = ["*/__main__.py", "*/_htmlparser.py"]
 
 [tool.coverage.report]
 fail_under = 95

@@ -8,7 +8,7 @@ builder, and the parity tests require both to agree.
 
 from __future__ import annotations
 
-from html.parser import HTMLParser
+from ._htmlparser import HTMLParser
 
 VOID_ELEMENTS = frozenset(
     "area base br col embed hr img input link meta param source track wbr".split()
