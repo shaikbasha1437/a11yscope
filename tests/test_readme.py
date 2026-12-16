@@ -18,7 +18,12 @@ README = (ROOT / "README.md").read_text(encoding="utf-8")
 
 def test_readme_basics():
     assert README.startswith("# a11yscope")
-    assert "not on PyPI yet" in README
+    assert "not on PyPI yet" not in README
+    assert "pip install a11yscope\n" in README
+    assert (
+        "[![PyPI](https://img.shields.io/pypi/v/a11yscope)](https://pypi.org/project/a11yscope/)"
+        in README
+    )
     assert 'pip install "a11yscope @ git+https://github.com/shaikbasha1437/a11yscope.git"' in README
     assert "https://shaikbasha1437.github.io/a11yscope/" in README
     for word in ("--json", "--markdown", "--sarif", "--html", "--fail-on", "a11yscope rules"):
@@ -62,7 +67,8 @@ def test_readme_cli_examples_run():
 
 def test_examples_exist():
     workflow = (ROOT / "examples" / "github-actions.yml").read_text(encoding="utf-8")
-    assert "git+https://github.com/shaikbasha1437/a11yscope.git" in workflow
-    assert "not on PyPI yet" in workflow
+    assert "pip install a11yscope\n" in workflow
+    assert "git+https" not in workflow
+    assert "not on PyPI yet" not in workflow
     assert (ROOT / "LICENSE").read_text().startswith("MIT License")
     assert "0.1.0" in (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")

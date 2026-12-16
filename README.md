@@ -2,7 +2,16 @@
 
 Check HTML pages for accessibility issues. Each issue comes with a stable rule id, the WCAG success criterion it relates to, a severity (error, warning or info), its line and column, and a suggested fix.
 
-**a11yscope is not on PyPI yet.** Install it from GitHub:
+[![PyPI](https://img.shields.io/pypi/v/a11yscope)](https://pypi.org/project/a11yscope/)
+[![CI](https://github.com/shaikbasha1437/a11yscope/actions/workflows/ci.yml/badge.svg)](https://github.com/shaikbasha1437/a11yscope/actions/workflows/ci.yml)
+
+Install from PyPI:
+
+```bash
+pip install a11yscope
+```
+
+Or install from GitHub:
 
 ```bash
 pip install "a11yscope @ git+https://github.com/shaikbasha1437/a11yscope.git"
@@ -176,7 +185,7 @@ Each finding is a dictionary with `rule`, `severity`, `wcag`, `level`, `line`, `
 
 ## GitHub Actions
 
-See [`examples/github-actions.yml`](examples/github-actions.yml). It installs a11yscope from this repository, writes Markdown and SARIF reports, adds the Markdown to the job summary and fails on errors.
+See [`examples/github-actions.yml`](examples/github-actions.yml). It installs a11yscope from PyPI, writes Markdown and SARIF reports, adds the Markdown to the job summary and fails on errors.
 
 ## Rules
 
