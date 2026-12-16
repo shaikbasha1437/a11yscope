@@ -49,7 +49,7 @@ def test_readme_sample_markdown_is_real():
     result = build_result([check_source(sample_text("planted"), "samples/planted.html")], "error")
     rows = [line for line in render_markdown(result).splitlines() if line.startswith("|")]
     for line in rows[:4]:
-            assert line in README, line
+        assert line in README, line
 
 
 def test_readme_cli_examples_run():
